@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Sistema de Liberação de Crédito - Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- jsPDF para gerar PDF do contrato -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Sistema de Liberação de Crédito (Demo)</h1>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Solicitação de Crédito</h2>
+      <form id="loanForm">
+        <label>Nome completo
+          <input type="text" id="name" required>
+        </label>
+        <label>CPF
+          <input type="text" id="cpf" required>
+        </label>
+        <label>Valor solicitado (R$)
+          <input type="number" id="amount" required min="1">
+        </label>
+        <label>Comprovante de pagamento?
+          <select id="paid">
+            <option value="no">Não</option>
+            <option value="yes">Sim</option>
+          </select>
+        </label>
+        <label>Documentos entregues?
+          <select id="docs">
+            <option value="no">Não</option>
+            <option value="yes">Sim</option>
+          </select>
+        </label>
+        <div class="buttons">
+          <button type="submit">Enviar solicitação</button>
+          <button type="button" id="clearStorage">Limpar histórico demo</button>
+        </div>
+      </form>
+
+      <div id="result" class="result"></div>
+    </section>
+
+    <section class="history-section">
+      <h2>Histórico (demo local)</h2>
+      <table id="historyTable">
+        <thead><tr><th>Nome</th><th>CPF</th><th>Valor</th><th>Status</th><th>Ação</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="diagram-section">
+      <h2>Diagrama (referência)</h2>
+      <!-- incorporar a imagem do seu diagrama local (exemplo) -->
+      <img src="/mnt/data/A_flowchart_diagram_illustrates_a_credit_release_s.png" alt="Diagrama do sistema" style="max-width:100%;border:1px solid #ccc">
+    </section>
+  </main>
+
+  <footer>
+    <small>Demo criada para atividade — sem backend (prova de conceito)</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

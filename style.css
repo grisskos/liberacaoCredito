@@ -1,0 +1,138 @@
+:root {
+  --puc-red: #8C1B1B;
+  --puc-gold: #CFAE70;
+  --puc-gray-light: #F4F4F4;
+  --puc-gray-dark: #333;
+  --border-radius: 8px;
+  --transition: 0.25s ease;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--puc-gray-light);
+  margin: 0;
+  padding: 0;
+  color: var(--puc-gray-dark);
+}
+
+header {
+  background: var(--puc-red);
+  padding: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+h1 { margin: 0; font-size: 28px; }
+h3 { margin: 0; opacity: .9; }
+
+main {
+  max-width: 950px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  border-radius: var(--border-radius);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin: 12px 0;
+  font-weight: 550;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  font-size: 15px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--puc-red);
+  box-shadow: 0 0 6px rgba(140,27,27,0.3);
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 12px 20px;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: 15px;
+  border: none;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--puc-red);
+  color: white;
+}
+.btn-primary:hover {
+  background: #a32020;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn-secondary {
+  background: var(--puc-gold);
+  color: #111;
+}
+.btn-secondary:hover {
+  background: #d9c18c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.result {
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+}
+
+.result.approved {
+  background: #e9ffe9;
+  border-left: 4px solid #2ecc71;
+}
+
+.result.rejected {
+  background: #ffecec;
+  border-left: 4px solid #e74c3c;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+th {
+  background: var(--puc-red);
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+  background: var(--puc-red);
+  color: white;
+}
